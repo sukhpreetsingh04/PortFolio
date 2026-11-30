@@ -8,9 +8,9 @@ My personal portfolio website, built to showcase my projects, technical skills, 
 
 ## About
 
-I'm a Computer Science student interested in mobile application development and building practical software projects.
+I'm a Computer Science student interested in backend engineering and building practical software projects.
 
-My current focus is on **Kotlin, Android development, and Flutter**, while strengthening my fundamentals through hands-on learning and experimentation.
+My current focus is on **Python, Java, C++, and backend development**, while strengthening my computer science fundamentals through hands-on learning and experimentation.
 
 This portfolio is built using **HTML and CSS**, with an emphasis on simplicity, readability, and maintainability.
 
