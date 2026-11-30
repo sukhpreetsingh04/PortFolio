@@ -30,9 +30,10 @@ This portfolio is built using **HTML and CSS**, with an emphasis on simplicity, 
 
 ## Tech Stack
 
-- **Languages:** Kotlin, HTML, CSS
-- **Mobile Development:** Android, Jetpack Compose, Flutter *(learning and development)*
-- **Tools:** Git, GitHub
+- **Languages:** Python, Java, C++, HTML, CSS
+- **Backend & Databases:** SQL, SQLite
+- **Tools:** Git, GitHub, Netlify
+
 
 ## Author
 
